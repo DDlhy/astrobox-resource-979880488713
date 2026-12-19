@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "979880488713",
+    "restype": "watchface",
+    "name": "微互传",
+    "description": "一个可以传手环文件的应用，利用原生Android和win蓝牙分享，无需下载应用即可传",
+    "preview": [
+      "media/ChatGPT 图像 2026年12月19日 19_59_09.webp",
+      "media/ChatGPT 图像 2026年12月19日 19_59_15.webp",
+      "media/download.webp"
+    ],
+    "icon": "media/0456c33633a7fd7e01c1368354bd9ed0.png",
+    "cover": "media/下载 (2).webp",
+    "author": [
+      {
+        "name": "lhy",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.3.5",
+      "file_name": "downloads/微互传-v0.3.5-10pro-3.101.043.bin",
+      "versionCode": 773
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
